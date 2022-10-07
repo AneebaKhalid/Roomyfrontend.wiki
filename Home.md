@@ -10,8 +10,8 @@ Ich habe npm verwendet.
 * npm install react-calendar
 
 To run this Application go to frontend folder in the terminal.
-cd frontend
-npm start
+* cd frontend
+* npm start
 
 
 Es beginnt mit einer Anmeldeseite, leitet dann zur Homepage weiter.
